@@ -22,10 +22,18 @@
 | Платформа | Как открыть DLMessenger |
 | :-- | :-- |
 | **Windows 10/11 · x64** | [Скачать DLMessenger на Rust/Tauri](https://github.com/VegasGhoul/DLMessenger/releases/latest). Установленный клиент Tauri обновляется из приложения. |
-| **Android 7.0 и новее** | [Скачать APK 5.0.0](https://github.com/VegasGhoul/DLMessenger/releases/download/mobile-5.0.0/DLMessenger-5.0.0-Android.apk) или [открыть мобильный выпуск](https://github.com/VegasGhoul/DLMessenger/releases/tag/mobile-5.0.0). |
+| **Android 7.0 и новее** | [Скачать APK 6.0.0](https://github.com/VegasGhoul/DLMessenger/releases/download/mobile-6.0.0/DLMessenger-6.0.0-Android.apk) или [открыть мобильный выпуск](https://github.com/VegasGhoul/DLMessenger/releases/tag/mobile-6.0.0). |
 | **iPhone, Android и компьютер** | [Веб-версия](https://damagelife.ru/dlmessenger/app/) работает в браузере. На всех устройствах используется один аккаунт. |
 
 На Android установите новый APK поверх прежней версии. Контрольные суммы доступны в выпусках.
+
+## Что нового в 6.0
+
+- Публичные карточки событий с просмотром перед входом и записью по правилам сервера.
+- Перенос личного звонка и голосовой комнаты на другое устройство. Первое остаётся на связи до готовности второго.
+- Публичные плейлисты Яндекс Музыки в DLMusic с сохранением порядка в общей очереди.
+- [Примерка профиля на сайте](https://damagelife.ru/dlmessenger/#profile-fitting) с прямой ссылкой на выбранный образ.
+
 
 ## В обновлении 3.0
 
